@@ -2,7 +2,7 @@
 
 Hello World Demontration
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.loom.com/share/4ac612803ada472599ecaad5b0375f80)
 
 # Development Environment
 
